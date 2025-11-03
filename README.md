@@ -1,0 +1,1 @@
+# nqadzpro.github.qa
